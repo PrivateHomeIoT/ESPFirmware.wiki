@@ -11,7 +11,7 @@
 ##### WiFi-Network-SSID: ```setSSID``` --> Expected value: char* with maximum length of 32
 ##### WiFi-Network-Password: ```setPW``` --> Expected value: char* with maximum length of 64
 ##### Server-IP-Address: ```setServer``` --> Expected value: char[16]
-##### AES-Key: ```setAESKey``` --> Expected value: char[16]
+##### AES-Key: ```setAESKey``` --> Expected value: Base64 encoded char[16]
 ##### MasterID: ```setID``` --> Expected value: char[5] ([a-Z0-9])
 
 ## Answers
